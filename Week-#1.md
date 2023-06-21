@@ -12,7 +12,7 @@ Searching and understanding the approach and the key processes of building an ap
 
 ## Vector Databases :
 A vector database is a type of database that stores vector embeddings and retrieves data based on its similarity to other data points. Vector databases are commonly used in applications such as image and speech recognition, natural language processing, and recommendation systems.
-These databases are becoming increasingly important in modern data engineering. With the ever-growing amounts of data being collected, it's important to have databases that can efficiently and accurately retrieve the most relevant data. Vector databases are a powerful tool in achieving these goalS:
+These databases are becoming increasingly important in modern data engineering. With the ever-growing amounts of data being collected, it's important to have databases that can efficiently and accurately retrieve the most relevant data. Vector databases are a powerful tool in achieving the following goals:
 1. long term memory for LLMs
 2. semantic search
 3. similarity search for text, images or video data
