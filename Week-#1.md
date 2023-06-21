@@ -19,4 +19,4 @@ These databases are becoming increasingly important in modern data engineering. 
 4. recommendation engine
 
 ### Vector Embeddings:  
-
+An embedding is a vector representation of a piece of data (e.g. some text) that is meant to preserve aspects of its content and/or its meaning. Chunks of data that are similar in some way will tend to have embeddings that are closer together than unrelated data.
